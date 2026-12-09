@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Ameya 👋
 
-<!--
-**ameya182003/ameya182003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Engineer & AI Engineer** based in Mumbai, India
 
-Here are some ideas to get you started:
+I build data pipelines and AI applications that turn raw data into decisions.
+At Morningstar, I automate fund data operations with Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+- ☁️ **Data Engineering:** ETL/ELT pipelines on Azure, AWS and GCP
+- 🤖 **AI Engineering:** LLM apps, RAG, agents and text-to-SQL
+- ⚙️ **Automation:** Python workflows that replace manual data operations
+
+## Tech stack
+**Languages:** Python, SQL, T-SQL, PySpark
+**Cloud and data:** Azure (ADF, Databricks, Synapse), AWS (S3, Lambda, Glue, Athena, Step Functions), GCP (BigQuery), Snowflake, dbt, Airflow
+**AI:** LangGraph, RAG, Pinecone, LLM APIs, Streamlit
+**BI and tools:** Power BI, Looker Studio, Git, Docker
+
+## Connect with me
+[LinkedIn](https://www.linkedin.com/in/ameya-modak) · ameyamodak26@gmail.com

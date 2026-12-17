@@ -3,7 +3,7 @@
 **Data Engineer & AI Engineer** based in Mumbai, India
 
 I build data pipelines and AI applications that turn raw data into decisions.
-At Morningstar, I automate fund data operations with Python.
+At Morningstar, I automate financial data workflows with Python and AI.
 
 ## What I do
 - ☁️ **Data Engineering:** ETL/ELT pipelines on Azure, AWS and GCP
